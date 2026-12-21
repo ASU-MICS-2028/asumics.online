@@ -11,6 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 DATA, SRC, DIST = ROOT / "data", ROOT / "src", ROOT / "dist"
+PHOTOS = ROOT / "static" / "people"  # optional <id>.jpg/.png/.webp; served from /people/
+PHOTO_TYPES, PHOTO_MAX_KB = {".jpg", ".jpeg", ".png", ".webp"}, 300
 PUB_STATUSES = {None, "Accepted", "In preparation", "Dataset", "Conference paper"}
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 PHONE = re.compile(r"\+?\d[\d\s().-]{7,}\d")
@@ -100,6 +102,13 @@ def validate(site, people, pubs, courses, groups):
         need(isinstance(g.get("course"), str), w, '"course" is missing')
         for t in g.get("teams", []):
             need(t.get("name") and is_str_list(t.get("members")), w, "each team needs a name and members")
+    for f in PHOTOS.glob("*"):
+        if f.name.startswith("."):
+            continue
+        w = f"static/people/{f.name}"
+        need(f.suffix.lower() in PHOTO_TYPES, w, f"photos must be one of {sorted(PHOTO_TYPES)}")
+        need(f.stem in ids, w, f'"{f.stem}" is not anyone\'s id; name the photo after the id in data/people/')
+        need(f.stat().st_size <= PHOTO_MAX_KB * 1000, w, f"photo is over {PHOTO_MAX_KB} KB; crop it square and save it at about 400x400")
     for name, obj in (("site.json", site), ("publications.json", pubs), ("courses.json", courses), ("groups.json", groups)):
         check_strings(obj, name)
 
@@ -119,10 +128,16 @@ def link(label, url, cls=""):
     return f'<a href="{e(url)}"{ext}{cls}>{e(label)}</a>'
 
 
+def photo(p):
+    """The photo in static/people/ if there is one, otherwise the GitHub profile picture."""
+    local = [f for f in PHOTOS.glob(p["id"] + ".*") if f.suffix.lower() in PHOTO_TYPES]
+    return f"/people/{local[0].name}" if local else p["avatar"]
+
+
 def avatar(p, size):
     # Initials sit underneath; the photo covers them, and removes itself if it fails to load.
     return (f'<span class="av"><span aria-hidden="true">{e(initials(p["name"]))}</span>'
-            f'<img src="{e(p["avatar"])}" alt="{e(p["name"])}" width="{size}" height="{size}" loading="lazy" decoding="async" '
+            f'<img src="{e(photo(p))}" alt="{e(p["name"])}" width="{size}" height="{size}" loading="lazy" decoding="async" '
             f'onerror="this.remove()"></span>')
 
 
@@ -168,7 +183,7 @@ def render(site, people, pubs, courses, groups):
 
     # What the dialog and search need, embedded once. "</" is escaped so text can't close the script tag.
     client = [{k: p[k] for k in ("id", "name", "avatar", "focus", "one_liner", "profile", "now", "before",
-                                 "education", "recognition", "links", "note", "areas")} | {"ini": initials(p["name"])}
+                                 "education", "recognition", "links", "note", "areas")} | {"ini": initials(p["name"]), "avatar": photo(p)}
               for p in people]
     client_json = json.dumps(client, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     url = f'https://{site["domain"]}/'

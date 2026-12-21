@@ -11,7 +11,7 @@ Your entry is `data/people/<your-id>.json`, and it's yours. Edit it on GitHub (t
 - Write in the third person, in plain English, and only claim what your own LinkedIn, site or GitHub backs up.
 - No emails, phone numbers, birthdays or addresses. The build refuses anything that looks like an email or phone number.
 - `areas` must come from the filters in `data/site.json` (`AI/ML`, `Software`, `Cloud`, `Security`, `Data`, `Research`).
-- Your photo is your GitHub profile picture. Change it on GitHub, not here.
+- Your photo: add `static/people/<your-id>.jpg` (or `.png` / `.webp`), cropped square, about 400×400 and under 300 KB. Without one, the page uses your GitHub profile picture, and initials if that fails.
 - Links must start with `https://`.
 
 Publications, courses and groups are in `data/publications.json`, `data/courses.json` and `data/groups.json`. The section text, stats and programme are in `data/site.json`.

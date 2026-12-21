@@ -1,0 +1,48 @@
+{
+  "id": "micheal",
+  "name": "Micheal Boadi",
+  "github": "1realMicheal",
+  "avatar": "https://github.com/1realMicheal.png?size=200",
+  "focus": "Computer vision & responsible AI",
+  "areas": [
+    "AI/ML",
+    "Research"
+  ],
+  "track": null,
+  "one_liner": "Vision and medical-imaging researcher at KNUST's Responsible AI Lab; paper accepted at AISB 2026.",
+  "profile": [
+    "Micheal is an MPhil student working on AI, computer vision and practical intelligent systems across hardware and software. He is a research assistant at the Responsible AI Lab (RAIL) at KNUST, working on hybrid CNN and vision-transformer models for medical image segmentation and on transcribing and translating local court proceedings between Ghanaian languages and English. He is also a remote research intern with North Dakota State University's transportation research lab, applying vision-language models to traffic safety, and lab instructor for KNUST's Robotics and Computer Vision course.",
+    "His paper on aligning uncertainty and explanations in EEG models under artifact and explainer perturbations was accepted at the AISB 2026 XTAI symposium. He is preparing DPASNet, a dual-path segmentation network for skin-lesion analysis, for a MICCAI 2026 workshop, and a systematic review of CNN and vision-transformer hybrids for skin-lesion analysis.",
+    "He graduated with First Class honours in Computer Engineering from KNUST (2025). His capstone, a CNN for detecting defects on printed circuit boards (91% precision, 88% recall), was shown at KNUST Technology Week. Other projects include a waste-sorting image classifier and a seq2point model for appliance-level energy disaggregation. He interned at the Electricity Company of Ghana and the KNUST College of Engineering Innovation Centre, and has served as research coordinator for the IEEE Computer Society KNUST chapter."
+  ],
+  "now": [
+    "Research Assistant, Responsible AI Lab, KNUST",
+    "Remote Research Intern, NDSU transportation lab",
+    "MPhil ICS student"
+  ],
+  "before": [
+    "Engineering Intern, Electricity Company of Ghana (2024)",
+    "Deputy Judicial Chair, ACES KNUST (2024)"
+  ],
+  "education": [
+    "BSc Computer Engineering, KNUST, First Class (2025)"
+  ],
+  "recognition": [
+    "Paper accepted, AISB 2026 XTAI symposium"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://1realmicheal.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/1realMicheal"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/micheal-boadi/"
+    }
+  ],
+  "note": null
+}

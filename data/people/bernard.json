@@ -1,0 +1,55 @@
+{
+  "id": "bernard",
+  "name": "Bernard Marfo Adjei",
+  "github": "adjeibernardmarfo",
+  "avatar": "https://github.com/adjeibernardmarfo.png?size=200",
+  "focus": "Embedded AI & graph neural nets",
+  "areas": [
+    "AI/ML",
+    "Research",
+    "Software"
+  ],
+  "track": null,
+  "one_liner": "MPhil researcher pushing ML models toward kilobyte-scale hardware; published on physics-informed GNNs for power grids.",
+  "profile": [
+    "Bernard is an MPhil student and Mastercard Foundation Scholar, and a software engineer at Adaptive Computer Solutions (since June 2026). His research question is how far AI can be pushed when compute, memory and power are scarce: taking models that need more than 100 MB and getting them toward 256 KB while keeping them useful. He describes his focus as ML and LLM fine-tuning, AI agents, edge AI and hardware-software co-design.",
+    "Before Ashesi he spent about 20 months as a research assistant on the KNUST Engineering Education Project (KEEP), and advised undergraduate interns there. His work tackled the 'blind grid' problem: using physics-informed spatiotemporal graph neural networks to estimate the full state of a power grid from sparse, noisy measurements while respecting physical laws. That work produced two 2026 journal papers on AC optimal power flow, one predicting it end to end and one using the network to warm-start a conventional solver alongside a Modified Seagull Optimization Algorithm.",
+    "He earned a First Class BSc in Electrical and Electronic Engineering at KNUST (2024), where he also worked as a software and automation engineer during his internship years. He was a Spero Foundation Scholar as an undergraduate. He has volunteered as a contributor to Ghana NLP since 2025 and is a founding member of Quantum Security Defence (since 2024). He holds DeepLearning.AI certificates in supervised ML and neural networks and MathWorks' exploratory data analysis certificate, and has passed LinkedIn's skill assessments in machine learning, Python, C and MATLAB."
+  ],
+  "now": [
+    "Software Engineer, Adaptive Computer Solutions",
+    "MPhil ICS, Mastercard Foundation Scholar"
+  ],
+  "before": [
+    "Research Assistant, KNUST Engineering Education Project (2024 to 2026)",
+    "Undergraduate Intern Advisor, KEEP",
+    "Software and Automation Engineer, KNUST (2022 to 2023)"
+  ],
+  "education": [
+    "BSc Electrical and Electronic Engineering, KNUST, First Class (2024)"
+  ],
+  "recognition": [
+    "Mastercard Foundation Scholar (2026)",
+    "Spero Foundation Scholar (2020)",
+    "2 journal papers, ELENE (2026)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/adjeibernardmarfo"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0003-6051-7781"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/ben-gentle"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bernardmarfoadjei/"
+    }
+  ],
+  "note": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "isaac",
+  "name": "Isaac Ansah Amoah",
+  "github": "isanamoa",
+  "avatar": "https://github.com/isanamoa.png?size=200",
+  "focus": "Public-sector IT & web",
+  "areas": [
+    "Security",
+    "Software"
+  ],
+  "track": "Cybersecurity",
+  "one_liner": "Public-sector IT engineer since 2008; graduated as GCTU's overall best undergraduate student.",
+  "profile": [
+    "Isaac (Nana) is an information technology engineer who has worked in Ghana's public sector since 2008, across software development, data analytics and cybersecurity intelligence. He designs, builds and deploys secure, scalable and intelligent systems for national security and strategic operations, using technology to solve security problems, improve decision-making and make institutions more resilient. His listed strengths include intelligence analysis, data modelling, software design and documentation.",
+    "He holds a BSc in Information Technology from GCTU (2017 to 2021), graduating as the university's overall best undergraduate student and giving the valedictory address. There he was also a student mentor and on the developer team. He later trained in front-end development through Azubi Africa. He builds web apps in React, Next.js and TypeScript. In the programme he is on the cybersecurity track, and this term he took every course on offer, Information Security Management and Incident Response and NLP included. His class work includes NkwaPay, a responsible credit-scoring service for a mobile-money lender, and the secure student-records portal with passkey sign-in for Cybersecurity Essentials."
+  ],
+  "now": [
+    "IT Engineer, Government of Ghana (since 2008)",
+    "MSc ICS student"
+  ],
+  "before": [],
+  "education": [
+    "BSc Information Technology, GCTU (2021)",
+    "Front-end training, Azubi Africa"
+  ],
+  "recognition": [
+    "Overall Best Undergraduate Student and valedictorian, GCTU (2021)"
+  ],
+  "links": [
+    {
+      "label": "Valedictory speech",
+      "url": "https://www.youtube.com/watch?v=BygKd0Ichxo"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/isanamoa"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/isaac-ansah-amoah-535759b0/"
+    }
+  ],
+  "note": null
+}

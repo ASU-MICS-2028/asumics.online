@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{TAGLINE}}">
+<link rel="canonical" href="{{URL}}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#6e1422">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{TAGLINE}}">
+<meta property="og:image" content="{{URL}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{TAGLINE}}">
+<meta name="twitter:image" content="{{URL}}og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://avatars.githubusercontent.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.replace("no-js","js")</script>
+<style>
+{{STYLE}}
+</style>
+<script type="application/ld+json">{{LD_JSON}}</script>
+</head>
+<body>
+
+<nav class="top" aria-label="Sections"><div class="wrap"><b>MICS <span>2028</span></b>{{NAV}}</div></nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <h1>{{TITLE}}</h1>
+   <p>{{TAGLINE}}</p>
+   <div class="k">{{STATS}}</div>
+  </div>
+  <svg viewBox="0 0 600 380" role="img" aria-label="Illustration of the Berekuso hills with red-brick campus buildings under a sky of sixteen connected points">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7283a"/><stop offset="1" stop-color="#e0603f"/></linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b3f"/><stop offset="1" stop-color="#1e4a2b"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c46a52"/><stop offset="1" stop-color="#9a4636"/></linearGradient>
+   </defs>
+   <rect width="600" height="380" rx="18" fill="url(#sk)"/>
+   <circle cx="470" cy="120" r="44" fill="#f2b705"/>
+   <circle cx="470" cy="120" r="62" fill="#f2b705" opacity=".18"/>
+   <g stroke="#ffd96a" stroke-opacity=".55" stroke-width="1.4">{{NET}}</g>
+   <path d="M0 250 C90 200 160 215 240 235 S420 190 600 230 V380 H0Z" fill="url(#h2)" opacity=".75"/>
+   <path d="M0 285 C110 245 200 262 300 275 S480 250 600 268 V380 H0Z" fill="url(#h1)"/>
+   <g>
+    <rect x="210" y="228" width="120" height="52" fill="#b2442f"/><rect x="210" y="228" width="120" height="8" fill="#7f2a1d"/>
+    <polygon points="204,230 270,206 336,230" fill="#5e1e17"/>
+    <rect x="336" y="240" width="74" height="40" fill="#a43d2a"/><polygon points="332,242 373,224 414,242" fill="#541a14"/>
+    <g fill="#ffe7a8"><rect x="222" y="246" width="12" height="16"/><rect x="244" y="246" width="12" height="16"/><rect x="266" y="246" width="12" height="16"/><rect x="288" y="246" width="12" height="16"/><rect x="310" y="246" width="12" height="16"/><rect x="348" y="254" width="10" height="13"/><rect x="368" y="254" width="10" height="13"/><rect x="388" y="254" width="10" height="13"/></g>
+    <rect x="330" y="228" width="6" height="52" fill="#7f2a1d"/>
+   </g>
+   <path d="M0 318 C140 296 260 310 380 304 S540 296 600 306 V380 H0Z" fill="#163a22"/>
+   <g fill="#0f2a18"><ellipse cx="90" cy="300" rx="26" ry="18"/><rect x="87" y="300" width="6" height="22"/><ellipse cx="520" cy="290" rx="30" ry="20"/><rect x="517" y="290" width="6" height="24"/><ellipse cx="150" cy="306" rx="18" ry="13"/></g>
+  </svg>
+ </div>
+</header>
+
+<main>
+<section class="band" id="class"><div class="wrap">
+ <h2>{{CLASS_TITLE}}</h2>
+ <p class="lead">{{CLASS_LEAD}}</p>
+ <div class="tools">
+  <label class="sr" for="q">Search the class</label>
+  <input id="q" type="search" placeholder="Search names, companies, skills" autocomplete="off">
+  <div id="f" class="chips" role="group" aria-label="Filter by field">{{CHIPS}}</div>
+ </div>
+ <div class="grid" id="grid">{{CARDS}}</div>
+ <p id="none" class="lead" hidden>No one matches that search.</p>
+</div></section>
+
+<section class="band alt" id="research"><div class="wrap">
+ <h2>{{RESEARCH_TITLE}}</h2>
+ <p class="lead">{{RESEARCH_LEAD}}</p>
+ <div class="pubs">{{PUBS}}</div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <h2>{{WORK_TITLE}}</h2>
+ <p class="lead">{{WORK_LEAD}}</p>
+ <div class="courses">{{COURSES}}</div>
+</div></section>
+
+<section class="band alt" id="groups"><div class="wrap">
+ <h2>{{GROUPS_TITLE}}</h2>
+ <p class="lead">{{GROUPS_LEAD}}</p>
+ <div class="groups">{{GROUPS}}</div>
+</div></section>
+
+<section class="band" id="programme"><div class="wrap">
+ <h2>{{PROGRAMME_TITLE}}</h2>
+ <p class="lead">{{PROGRAMME_LEAD}}</p>
+ <div class="conc">{{CONC}}</div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+ <div>{{FOOTER}}</div>
+ <div><a href="{{ORG}}" target="_blank" rel="noopener">GitHub organisation</a> · <a href="{{PROGRAMME_URL}}" target="_blank" rel="noopener">About the programme</a></div>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dn"></dialog>
+
+<script id="people" type="application/json">{{PEOPLE_JSON}}</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

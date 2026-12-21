@@ -1,0 +1,46 @@
+{
+  "id": "clifford",
+  "name": "Clifford Yeboah",
+  "github": "YCliffe21",
+  "avatar": "https://github.com/YCliffe21.png?size=200",
+  "focus": "Data science & HCI",
+  "areas": [
+    "AI/ML",
+    "Security"
+  ],
+  "track": "Cybersecurity",
+  "one_liner": "Ashesi alumnus and former faculty intern; built DeMalvertiser to detect malicious ads on Android.",
+  "profile": [
+    "Clifford is a returning Ashesi alumnus with a BSc in Management Information Systems (2020 to 2024). His undergraduate coursework spanned information security, IT infrastructure and systems administration, machine learning, databases and systems analysis, and he lists penetration testing among his skills. His interests now sit in data science, machine learning and human-computer interaction, and in the programme he is on the cybersecurity track.",
+    "After graduating he spent a year as a faculty intern at Ashesi (Aug 2024 to Jun 2025), leading weekly discussion and lab sessions, grading, holding office hours and supporting faculty research with literature reviews, data collection and analysis. In early 2026 he did programme support for the Asakheni accelerator, tracking participants' milestones, reporting on engagement and organising fundraising leads.",
+    "His earlier experience is unusually varied: an internship at Ecobank eProcess, where he wrote the division's first intern manual and prepared daily forex and settlement reports; marketing at the fintech Mazzuma; digital communications for The Education Collaborative; and a year as a graphic designer at Steez Africa. His project DeMalvertiser uses machine learning to detect and mitigate malicious advertising on Android devices, and as an undergraduate he collected and processed data for ML work with Dashcart. He lists information, web and network security and penetration testing among his skills, holds Cisco's Introduction to Cybersecurity, and completed a case-writing and coaching programme for Ashesi faculty.",
+    "Design runs alongside the technical work. He has been design consultant for TEDxAshesiUniversity since 2023, shaping the visual identity of its \"Sankofa\" edition, after a year as its graphic designer. He also tutored Discrete Structures and Theory and coaches students on CVs and cover letters for Ashesi Career Services. A former colleague recommends him as one of the most versatile people he knows, equally keen on design, programming and entrepreneurship."
+  ],
+  "now": [
+    "MSc ICS student"
+  ],
+  "before": [
+    "Programme Support, Asakheni accelerator (2026)",
+    "Faculty Intern, Ashesi University (2024 to 2025)",
+    "Intern, Ecobank eProcess (2022)",
+    "Graphic Designer, Steez Africa (2019 to 2020)"
+  ],
+  "education": [
+    "BSc Management Information Systems, Ashesi (2024)"
+  ],
+  "recognition": [
+    "Cisco Introduction to Cybersecurity",
+    "ISC2 Candidate"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/YCliffe21"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/clifford-yeboah/"
+    }
+  ],
+  "note": null
+}

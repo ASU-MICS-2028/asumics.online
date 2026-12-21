@@ -1,0 +1,52 @@
+{
+  "id": "perfect",
+  "name": "Perfect Elorm Avugla",
+  "github": "PeaElorm",
+  "avatar": "https://github.com/PeaElorm.png?size=200",
+  "focus": "React Native, frontend & AWS",
+  "areas": [
+    "Software",
+    "Cloud"
+  ],
+  "track": null,
+  "one_liner": "Ships React Native features for a consumer app with about five million active users.",
+  "profile": [
+    "Perfect is a software engineer at Adaptive Computer Solutions (since August 2025), building production features in React Native for a consumer mobile app with about five million active users, with a focus on performance, stability and smooth experiences across platforms.",
+    "The path there started in biomedical engineering: a BSc from KNUST (2021) and national service as a biomedical engineer at St. Joseph Orthopaedic Hospital in Koforidua. A cloud-engineering internship with Azubi Africa led to AWS Solutions Architect certification, and front-end roles followed: Angular at Airban, the Youth+ admin dashboard for a UNDP health platform serving people living with HIV, the carbon-footprint calculator and TuulBox contractor tool at Kayak Technology Group, and ExampalGH, an adaptive exam-prep platform for BECE and WASSCE students with dashboards for teachers and parents.",
+    "Perfect is lead JavaScript instructor at Ghana Code Club, teaching children to program, mentors with BecauseSheCan, and spoke on the women-in-tech panel at the Volta Tech and Innovation Summit 2026. In class: frontend lead on AgroConnect Ghana and the SmartCity Accra citizen app, plus an ML credit-scoring project."
+  ],
+  "now": [
+    "Software Engineer, Adaptive Computer Solutions",
+    "JavaScript Instructor, Ghana Code Club",
+    "MSc ICS student"
+  ],
+  "before": [
+    "Frontend Developer, Exampal GH (2024 to 2025)",
+    "Frontend Developer, Kayak Technology Group (2024)",
+    "Frontend contract, UNDP consultancy (2023)",
+    "Biomedical Engineer, St. Joseph Orthopaedic Hospital (2021 to 2023)"
+  ],
+  "education": [
+    "BSc Biomedical Engineering, KNUST (2021)",
+    "Cloud Solutions Architect, Azubi Africa"
+  ],
+  "recognition": [
+    "AWS Certified Solutions Architect, Associate (2022)",
+    "Panellist, VTIS 2026"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://peaelorm.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/PeaElorm"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/perfect-elorm-avugla/"
+    }
+  ],
+  "note": null
+}

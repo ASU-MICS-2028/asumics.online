@@ -1,0 +1,48 @@
+{
+  "id": "alice",
+  "name": "Alice Iris Kare Acquah",
+  "github": "thealiceiris",
+  "avatar": "https://github.com/thealiceiris.png?size=200",
+  "focus": "Flutter & mobile",
+  "areas": [
+    "Software",
+    "Cloud"
+  ],
+  "track": null,
+  "one_liner": "Mobile engineer who shipped a year of Flutter features for ShaQ Express's delivery apps.",
+  "profile": [
+    "Alice is a software engineer focused on mobile, with growing interests in cloud and DevOps. She spent a year (Oct 2024 to Sep 2025) as a junior Flutter developer and mobile engineer at ShaQ Express in Accra, working across three apps: ShaQ Express Last Mile, the ShaQ Vendor app and the main ShaQ App. Her work covered feature development, UI, authentication, API integration and manual testing, built with GetX, BLoC, Provider and clean architecture.",
+    "At ShaQ she built a set of standard Flutter templates that cut new-project setup from about two weeks to two or three days, helped bring the crash rate down across several release cycles, and integrated a handful of third-party APIs into production apps. Before that she was a networks and systems intern at the Ghana Civil Aviation Authority, where she configured routers and ran training sessions for staff on subnetting and HTTP, and a software engineer at BigData Ghana, where she helped redesign the Forestry Commission website.",
+    "She holds a BSc in Computer Science from GIMPA (2021 to 2024), where she was an SRC class representative, volunteered as a teaching assistant for the Data Structures course, and served for a year as a Mental Health Student Ambassador, helping run peer-support and stress-management outreach. Through BecauseSheCan's mentorship programme she won the Outstanding Mentee Award (2022). The mentor who hired her for national service recommends her as curious, coachable and quick to pick things up. Her side projects include Remembrall, an ADHD-support app, and mac-organizer, a local-LLM file organiser for macOS, and her listed skills extend to Docker, Kubernetes, CI/CD and Linux."
+  ],
+  "now": [
+    "MSc ICS student, AI/ML focus"
+  ],
+  "before": [
+    "Junior Flutter Developer, ShaQ Express (2024 to 2025)",
+    "Networks intern, Ghana Civil Aviation Authority (2023)",
+    "Software Engineer, BigData Ghana (2022)"
+  ],
+  "education": [
+    "BSc Computer Science, GIMPA (2024)",
+    "Aburi Girls' SHS"
+  ],
+  "recognition": [
+    "BecauseSheCan Outstanding Mentee (2022)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/thealiceiris"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/iris-alice-kare-acquah-73a853189/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/thealiceiris"
+    }
+  ],
+  "note": null
+}

@@ -1,0 +1,52 @@
+{
+  "id": "elise",
+  "name": "Elise Oyilonye Kennedy-Angbo",
+  "github": "Elise-Oyi",
+  "avatar": "https://github.com/Elise-Oyi.png?size=200",
+  "focus": "Backend & business systems",
+  "areas": [
+    "Software"
+  ],
+  "track": null,
+  "one_liner": "Sole engineer behind Adansi Travels' booking platform and the payment API a partner bank approved for production.",
+  "profile": [
+    "Elise builds software for businesses that run on spreadsheets, paper trails and chat. She is IT Supervisor at Adansi Travels (where she started as an intern in 2022 and has worked full-time since 2024) and designs systems end to end, from the backend and APIs to the screens staff and customers use. She is specialising in Software Engineering in the MSc.",
+    "At Adansi she built the FIT system, a booking platform for independent travellers that replaced a spreadsheet-and-WhatsApp workflow. She shaped it with the staff who ran the old process and trained them in person; it has been live since March 2026 and the old workflow is fully retired. She built Bank Connect, the API a partner bank integrates with, where confirmed payments wait for staff approval before release; the bank tested it and cleared it for production. She also designed a permission model of about 50 granular permissions across 10 domains, automated marketing campaign setup (cutting setup time by 40%), and was sole engineer on Operations Station, a post-booking operations platform that reads from three other systems without copying their data.",
+    "Outside Adansi, she built the design system and screen layer for Prodasher, a savings app that splits income into pockets and locks some until they are due, fundable by USSD from a feature phone. Earlier she was a backend developer at Amazin Trips (Node, Express, Firebase; 25+ high-priority bugs caught before release) and a platform developer at Heritors Labs, where she built a fantasy-football competition platform in ASP.NET and React. A stated principle runs through her work: don't automate where money moves. She holds a BSc in Biomedical Engineering from the University of Ghana, with a final-year project in computer-aided drug discovery, and an HND in Computer Software Engineering."
+  ],
+  "now": [
+    "IT Supervisor, Adansi Travels",
+    "MSc ICS, Software Engineering specialisation"
+  ],
+  "before": [
+    "IT Executive, Adansi Travels (2024 to 2026)",
+    "Backend Developer, Amazin Trips (2023 to 2024)",
+    "Digital Platform Developer, Heritors Labs (2023)"
+  ],
+  "education": [
+    "BSc Biomedical Engineering, University of Ghana (2021)",
+    "HND Computer Software Engineering, IPMC (2022)"
+  ],
+  "recognition": [
+    "Bank Connect approved for production by a partner bank"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.elisekennedya.com/"
+    },
+    {
+      "label": "Prodasher",
+      "url": "https://www.prodasher.com/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Elise-Oyi"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/elise-kennedy-angbo/"
+    }
+  ],
+  "note": null
+}

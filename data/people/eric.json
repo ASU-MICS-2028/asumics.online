@@ -1,0 +1,50 @@
+{
+  "id": "eric",
+  "name": "Eric (Elikplim) Sunu",
+  "github": "ElikplimSunu",
+  "avatar": "https://github.com/ElikplimSunu.png?size=200",
+  "focus": "Android, Flutter & on-device LLMs",
+  "areas": [
+    "Software",
+    "AI/ML"
+  ],
+  "track": null,
+  "one_liner": "Founding engineer at LiveSpaces; his offline AR vision assistant placed 2nd of 670 in a global mobile-AI hackathon.",
+  "profile": [
+    "Eric, also known as Elikplim, is a full-stack and edge-AI engineer who builds web, mobile and TV apps in TypeScript, Kotlin and Flutter, and puts language and vision models on devices where they are hardest to run. He has been founding engineer at LiveSpaces, a SaaS digital-signage platform, since September 2023. There he led the cross-platform TV apps for Android TV, Fire TV and Roku, reworked database queries and asset pipelines, and automated deployments; the apps' memory footprint dropped by 94%.",
+    "His edge-AI work is his calling card. Lucid, an AR vision assistant with fully offline on-device inference, retrieval and vision-language models, took 2nd place out of 670 entries worldwide at the Cactus × Nothing × Hugging Face Mobile AI Hackathon (2024). Aduro Guard is a camera-first medicine-safety scanner for Ghana: Gemma 4 reads the pack on the phone, an offline copy of the Ghana FDA product register decides the verdict in tested code, and the result is spoken in English or Twi. TacitNode is an edge-to-cloud copilot for field technicians, with a 450M-parameter vision-language model he fine-tuned on electronics data, and TableTalk runs local LLMs on Android to answer questions about CSV files through native C++ bridges.",
+    "Beyond AI he built ThreatSketch, a cross-platform threat-modelling tool whose Python engine runs in the browser and reproduces the 54 threats of Microsoft's Threat Modeling Tool 7.3 on a reference model, row for row. He also architected SYTE Corp's methane-leak detection and compliance platform, built the front end of AttestIQ, a lease-underwriting fintech, worked on the TopExperience events app on the Play Store, and made a text-or-image-to-3D generator on NVIDIA's Trellis. He studied Computer Science at KNUST (2019 to 2023) after Mawuli School."
+  ],
+  "now": [
+    "Founding Engineer, LiveSpaces (since 2023)",
+    "MSc ICS student"
+  ],
+  "before": [
+    "3+ years shipping web, mobile and TV apps"
+  ],
+  "education": [
+    "BSc Computer Science, KNUST (2023)"
+  ],
+  "recognition": [
+    "2nd of 670, Cactus × Nothing × Hugging Face Mobile AI Hackathon (2024)"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://ericsunu.web.app/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ElikplimSunu"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sunueric/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/ElikplimSunu"
+    }
+  ],
+  "note": null
+}

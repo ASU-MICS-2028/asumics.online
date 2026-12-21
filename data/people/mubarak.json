@@ -1,0 +1,54 @@
+{
+  "id": "mubarak",
+  "name": "Mubarak Tijani",
+  "github": "Xenongt1",
+  "avatar": "https://github.com/Xenongt1.png?size=200",
+  "focus": "Post-quantum crypto & data engineering",
+  "areas": [
+    "Security",
+    "Data",
+    "Research"
+  ],
+  "track": "Cybersecurity",
+  "one_liner": "Data engineer and co-author of two IEEE papers, including Ghana's readiness for post-quantum cryptography.",
+  "profile": [
+    "Mubarak is a data engineer, quantum-computing and cryptography enthusiast and tech content creator from Takoradi, posting as TECHWITHCHEF1T across TikTok, YouTube and Telegram. He did his national service as a data engineer at AmaliTech (2025 to 2026), building pipelines with Airflow, Spark and Terraform, and is a Microsoft Certified Fabric Data Engineer Associate and AWS Certified Cloud Practitioner. In the programme he is on the cybersecurity track.",
+    "He co-authored two papers at the 2026 IEEE International Conference on Sustainable Science and Infrastructure Development (ICSID). The first assesses whether Ghana's financial infrastructure can migrate to post-quantum cryptography: Ghana's mobile money runs over USSD with a 182-byte message limit, while NIST's 2024 post-quantum standards use keys and signatures far larger than that. The study measured 79 USSD sessions in Accra, Takoradi and Tamale and simulated the new algorithms. The second presents a decentralised VPN secured on Ethereum, using wallet sign-in, NFT subscription tokens and WireGuard servers. He is also working on an NTT hardware accelerator in Verilog.",
+    "He holds a BSc in Computer Science from the University of Mines and Technology, Tarkwa (2025). Earlier he annotated data at Aya Data, built front ends at MegaMinds, ran social media for ekke and took part in IQM's quantum school and an IBM Qiskit event. He reached the national stage of the National Science and Maths Quiz."
+  ],
+  "now": [
+    "MSc ICS student"
+  ],
+  "before": [
+    "Data Engineer (national service), AmaliTech (2025 to 2026)",
+    "Social Media Manager, ekke (2023 to 2025)",
+    "Data Annotator, Aya Data (2025)"
+  ],
+  "education": [
+    "BSc Computer Science, UMaT Tarkwa (2025)"
+  ],
+  "recognition": [
+    "Microsoft Certified Fabric Data Engineer Associate (2026)",
+    "AWS Certified Cloud Practitioner (2026)",
+    "2 IEEE ICSID papers (2026)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Xenongt1"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mubarak-tijani-900528285/"
+    },
+    {
+      "label": "PQC paper",
+      "url": "https://doi.org/10.1109/ICSID69485.2026.11779172"
+    },
+    {
+      "label": "dVPN paper",
+      "url": "https://ieeexplore.ieee.org/document/11779195"
+    }
+  ],
+  "note": null
+}

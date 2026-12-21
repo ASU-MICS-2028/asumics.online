@@ -1,0 +1,40 @@
+{
+  "id": "kobina",
+  "name": "Kobina Adzeyena Opei Junior",
+  "github": "AdzeyenaOpei",
+  "avatar": "https://github.com/AdzeyenaOpei.png?size=200",
+  "focus": "Data science, BI & RAG",
+  "areas": [
+    "AI/ML",
+    "Data"
+  ],
+  "track": null,
+  "one_liner": "Built FloodGuard, an ML flood early-warning system for Ghana; BI dashboards at GCB Bank.",
+  "profile": [
+    "Kobina is specialising in AI and Data Science, with a particular interest in technology for climate. He graduated in Computer Science from Academic City University in 2026, where he served as Chief Judge of the student body and worked on projects in flood-risk analysis, diabetes prediction, dashboard reporting and business analytics.",
+    "His main project is FloodGuard, a machine-learning flood early-warning system designed for Ghana. He also built a retrieval-augmented assistant that answers questions over Ghana's 2020 election results and the 2025 Budget Statement. In 2025 he interned at GCB Bank, building Power BI dashboards and supporting the bank's data-warehouse project. He works mainly in Python, Power BI and machine learning, and has completed software-engineering job simulations with Walmart and Electronic Arts."
+  ],
+  "now": [
+    "MSc ICS, AI and Data Science specialisation"
+  ],
+  "before": [
+    "Student Intern, GCB Bank (2025)"
+  ],
+  "education": [
+    "BSc Computer Science, Academic City University (2026)"
+  ],
+  "recognition": [
+    "Chief Judge, Academic City student government"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AdzeyenaOpei"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kobina-opei/"
+    }
+  ],
+  "note": null
+}

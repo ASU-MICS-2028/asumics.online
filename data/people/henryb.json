@@ -1,0 +1,62 @@
+{
+  "id": "henryb",
+  "name": "Henry Kofi Brandoh",
+  "github": "henryhkb",
+  "avatar": "https://github.com/henryhkb.png?size=200",
+  "focus": "Health AI & full-stack",
+  "areas": [
+    "AI/ML",
+    "Research",
+    "Software"
+  ],
+  "track": null,
+  "one_liner": "Former hospital IT manager now researching trustworthy health AI; built ECG-Vision and SafeArrive.",
+  "profile": [
+    "Henry is an MPhil researcher working on trustworthy AI for low-resource healthcare, and a full-stack developer with more than six years in IT. He started out in cybersecurity and penetration testing before AI pulled him in late in his degree, a path Ashesi featured in its September 2026 profile of him. From 2020 to 2026 he was a software developer and then IT manager at Korle Bu Teaching Hospital, latterly at the National Cardiothoracic Centre, where he led a team of five, ran hospital systems and the health information system, and replaced paper logbooks with a letter and memo tracking system used across about ten departments. That job taught him, in his words, that technology has to work for the people using it, not just in a demo.",
+    "His health-AI projects follow from that. ECG-Vision detects atrial fibrillation from phone photos of printed 12-lead ECGs (ResNet-18 trained on PTB-XL), reaching 0.95 test F1 on 967 held-out ECGs and holding 0.92 to 0.96 on distorted images; a cardiologist sided with the model on six of seven of its apparent errors. SafeArrive, built at the Harvard HSIL Hackathon 2026, is an offline-first app that helps community health workers flag high-risk pregnancies in Twi or English, with an XGBoost risk model, LLM explanations and SMS referrals. He also built TriageIQ, an AI symptom-triage tool, a clinical-note summariser, and MetaCalib, an LLM calibration benchmark for a Kaggle and Google DeepMind competition.",
+    "His MPhil thesis predicts pulmonary embolism risk in people without symptoms, piloted on PhysioNet data with Ghanaian hospital data planned; he has completed CITI human-subjects research training for credentialed clinical data. He founded Orpasser, a live group-bus-travel platform with QR tickets and MTN MoMo escrow payments. Since 2025 he has volunteered as software developer and IT manager for Blood Cancer Foundation Ghana, building and running its Laravel site, CMS and online donations, and he has also volunteered as a software engineer with BecauseSheCan. He leads the research track of the Claude Builders Club at Ashesi. BSc ICT, GCTU (2020)."
+  ],
+  "now": [
+    "MPhil ICS researcher",
+    "Head of Research, Claude Builders Club, Ashesi",
+    "Founder, Orpasser"
+  ],
+  "before": [
+    "Software Developer and IT Manager, Korle Bu Teaching Hospital (2020 to 2026)"
+  ],
+  "education": [
+    "BSc Information Communication Technology, GCTU (2020)"
+  ],
+  "recognition": [
+    "Harvard HSIL Hackathon, 7th edition (2026)",
+    "CITI Human Research certification (2026)",
+    "Udacity Foundations of Generative AI"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://henryhkb.github.io/myprofile"
+    },
+    {
+      "label": "Ashesi feature",
+      "url": "https://ashesi.edu.gh/building-technology-around-real-world-needs-brandoh-m28/"
+    },
+    {
+      "label": "ECG-Vision demo",
+      "url": "https://huggingface.co/spaces/Henryhkb/ecg-vision"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/henryhkb"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/henry-kofi-brandoh-2964b92a7/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/henrybranny"
+    }
+  ],
+  "note": null
+}

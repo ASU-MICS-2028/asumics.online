@@ -1,0 +1,93 @@
+{
+  "title": "Ashesi MICS, Class of 2028",
+  "domain": "asumics.online",
+  "tagline": "Sixteen engineers, researchers and builders from across Ghana, learning to put data science and AI to work in secure, real-world systems at Ashesi University, Berekuso.",
+  "stats": [
+    {
+      "value": 16,
+      "label": "classmates"
+    },
+    {
+      "value": 7,
+      "label": "courses this term"
+    },
+    {
+      "value": 5,
+      "label": "papers out or accepted"
+    }
+  ],
+  "nav": [
+    [
+      "Class",
+      "#class"
+    ],
+    [
+      "Research",
+      "#research"
+    ],
+    [
+      "Projects",
+      "#work"
+    ],
+    [
+      "Groups",
+      "#groups"
+    ],
+    [
+      "Programme",
+      "#programme"
+    ]
+  ],
+  "links": {
+    "github_org": "https://github.com/ASU-MICS-2028",
+    "programme": "https://www.ashesi.edu.gh/masters-in-intelligent-computing-systems/"
+  },
+  "filters": [
+    "All",
+    "AI/ML",
+    "Software",
+    "Cloud",
+    "Security",
+    "Data",
+    "Research"
+  ],
+  "sections": {
+    "class": {
+      "title": "The class",
+      "lead": "Open any profile for the full write-up: what each person does now, where they came from, what they have built and published."
+    },
+    "research": {
+      "title": "Research and publications",
+      "lead": "Papers, accepted talks and open datasets from members of the class, newest first."
+    },
+    "work": {
+      "title": "What we are building this term",
+      "lead": "Most technical courses run on Prosits, Ashesi's problem-based format: multi-week briefs set in a real Ghanaian context, worked in teams of four to six, ending in a repo, a report and a defence. Leadership and Ethics runs as a seminar."
+    },
+    "groups": {
+      "title": "Course groups",
+      "lead": "Each course has its own teams, so everyone works with almost everyone over the semester."
+    },
+    "programme": {
+      "title": "The programme"
+    }
+  },
+  "footer": "Ashesi University · MSc/MPhil Intelligent Computing Systems · Class of 2028",
+  "programme": {
+    "intro": "The MSc/MPhil in Intelligent Computing Systems is a two-year graduate programme. Everyone takes at least two courses in each concentration, goes deeper in one, then finishes with Building Secure Intelligent Systems and either an industry practicum (MSc) or a thesis (MPhil).",
+    "concentrations": [
+      {
+        "name": "Software engineering and systems",
+        "courses": "Software Engineering Essentials, Agile Methods, Measurement and Testing, Cloud Computing, Embedded Systems, Blockchain, IoT."
+      },
+      {
+        "name": "AI and data science",
+        "courses": "Machine Learning and Data Science, Deep Learning, Natural Language Processing, Computer Vision, Autonomous Robotics."
+      },
+      {
+        "name": "Cybersecurity",
+        "courses": "Cybersecurity Essentials, Information Security Management and Incident Response, Security Architecture, Security Management, Privacy-Preserving Systems, Cloud and IoT Security, AI and Security."
+      }
+    ]
+  }
+}

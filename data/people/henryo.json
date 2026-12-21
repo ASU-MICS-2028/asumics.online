@@ -1,0 +1,43 @@
+{
+  "id": "henryo",
+  "name": "Henry Nii-Amarh Olletey",
+  "github": "henryolletey",
+  "avatar": "https://github.com/henryolletey.png?size=200",
+  "focus": "Product analytics",
+  "areas": [
+    "Data"
+  ],
+  "track": null,
+  "one_liner": "Senior product analyst for global remittances at Sendwave and Zepz; earlier MTN Ghana's decisions team.",
+  "profile": [
+    "Henry is an analytics specialist with close to a decade in product and consumer insights, specialising in data mining, visualisation and turning consumer insight into acquisition, retention and business value. From 2021 to early 2025 he was a senior product analyst at Sendwave and then its parent company Zepz, both international remittance businesses. He led KPI dashboards and insights for the Payments and the Onboarding and Experience teams, designed and analysed A/B tests with growth managers across markets, measured feature impact, and built churn-prediction and segmentation models.",
+    "Before that he spent nearly four years as a decisions analyst at MTN Ghana, using clustering to find customer segments, building location-intelligence dashboards that tracked sales channels down to district and town level, and combining churn models, focus groups and cross-sell campaigns to improve retention. Earlier roles include data analyst at Viotech Ghana, where telecoms-data campaigns lifted early adoption by 27% in six months, and UX researcher with The Cobalt Partners, leading field research on Star Oil's value proposition.",
+    "He is a returning Ashesi alumnus (BSc Computer Science, 2014). As a student he programmed a tour-guide robot for campus and built tools for the Village of Hope orphanage school; after graduating he was a faculty intern teaching calculus, statistics and quantitative methods, and helped design a four-year STEAM computer-science curriculum for a rural school with Princeton University's PAGA Project. Teaching runs through his volunteering too: as a student he tutored maths weekly at an under-funded school in Berekuso through the Ashesi Berekuso Math Project, and before university he taught public health to 13 to 16-year-olds with the EYEH Foundation."
+  ],
+  "now": [
+    "MSc ICS student"
+  ],
+  "before": [
+    "Senior Product Analyst, Zepz and Sendwave (2021 to 2025)",
+    "Decisions Analyst, MTN Ghana (2017 to 2021)",
+    "Data Analyst, Viotech Ghana (2016 to 2017)",
+    "Faculty Intern, Ashesi (2014 to 2016)"
+  ],
+  "education": [
+    "BSc Computer Science, Ashesi (2014)"
+  ],
+  "recognition": [
+    "Power BI Data Analysis and Reporting, LEORON (2019)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/henryolletey"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/henryolletey/"
+    }
+  ],
+  "note": null
+}

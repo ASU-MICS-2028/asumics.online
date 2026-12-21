@@ -1,0 +1,67 @@
+[
+  {
+    "code": "ICS 530",
+    "name": "Software Engineering Essentials",
+    "summary": "The term started with inclusive design for Ashesi's own Akornor Cafeteria: one team designed a digital ordering system for visually impaired users and the other for students with ADHD, first as researched Figma prototypes, then as use-case, flow and sequence models of what happens inside the system. Quizzes and interviews covered design patterns, software quality estimation, and availability and reliability calculations. The capstone, worth 40% of the grade, splits the class into two companies that build an intelligent system for an African problem with Scrum from 9 November to 18 December, then present a working prototype and an ACM-format paper at the Ashesi Software Engineering Research Conference (ASERC). Nyansapo built Twɛn, a virtual queue for outpatient clinics that patients join by USSD, SMS or web. Its paper tests whether the offline staff board keeps the queue correct when the network fails: across 140 simulated outages and 15,505 staff taps, no action was lost or applied twice. Nkenten built AutoCare, a mobile and web system that reminds drivers when safety-related servicing is due and helps them find a mechanic whose skills have been assessed service by service, with a USSD menu for drivers without mobile data. Its paper reports a 72-hour availability test in which all three monitored checks beat a 99% target, and a survey of 19 drivers and interviews with three mechanics: twelve drivers had missed or delayed a service in the past year because they forgot it was due.",
+    "links": []
+  },
+  {
+    "code": "ICS 534",
+    "name": "Cloud Computing",
+    "summary": "Three Prosits, built up through fourteen weekly labs. AgroConnect Ghana starts from empty cloud accounts compared across AWS, Azure and Google Cloud, and grows into containerised microservices, a managed database, an offline-capable web app for farmers and a multi-country network with a load balancer. HealthConnect Ghana, set with the Ghana Health Service as client, connects rural communities to care: scoped access control, encryption and a FHIR-aligned health record, serverless appointment reminders, a basic telemedicine video call, and a CI/CD pipeline with infrastructure as code. SmartCity Accra, for the Accra Metropolitan Assembly, adds auto-scaling, monitoring and load testing, a cost and sustainability model, a live IoT sensor pipeline, and an urban-analytics ML model trained, deployed and monitored in the cloud, before a final lab ties all three together. Each student also reviewed a recent cloud-systems research paper.",
+    "links": []
+  },
+  {
+    "code": "ICS 553",
+    "name": "Machine Learning Essentials",
+    "summary": "Where Ghana's limited bed nets should go, using DHS survey data and district rankings. NkwaPay: fair, explainable credit scoring for a mobile-money lender. The capstone is the course's exam: each group picks an African problem with a real decision-maker and takes it end to end, from data to a usable tool, with a datasheet, a model card, a fairness review and an oral defence. Projects include weekly flood warnings for all 16 regions and next-day air-quality alerts for Accra.",
+    "links": []
+  },
+  {
+    "code": "ICS 554",
+    "name": "Natural Language Processing",
+    "summary": "Language models from scratch for Ewe (n-gram versus LSTM and transformer), adapting an open LLM to health and agriculture with LoRA, and a platform where agents turn a plain-language description into a running, tested API. Prosit 3 is speech recognition: a dictation system so doctors at a pan-African hospital network can speak their notes, trained on AfriSpeech-200 African-accented English, with the case for transformers over RNNs. Final projects include \"What did my MP say?\", which answers plain-language questions about Ghana's Hansard from 402,308 speeches and checks every line of the answer against the record.",
+    "links": []
+  },
+  {
+    "code": "ICS 570",
+    "name": "Cybersecurity Essentials",
+    "summary": "A secure student-records portal with passkey sign-in, per-request role and ownership checks and AES-256-GCM, with an evidence report of attacks and defences.",
+    "links": []
+  },
+  {
+    "code": "ICS 521",
+    "name": "Leadership and Ethics Seminar",
+    "summary": "A seminar for the whole class on what good leadership is, with a focus on leading where algorithms, automation and data raise new questions of transparency, harm and responsibility. Topics ran from self-awareness and emotional intelligence to influence, followership, diversity, corporate governance and moral courage. The mid-semester Prosit applied Goleman's leadership styles to a struggling Ghanaian govtech firm, and groups presented servant, transformational, transactional, adaptive and value-based leadership through an African Ubuntu lens. A guest lecture covered AI as a teammate and the EU AI Act. The final case, \"Nuru Is Not Neutral\", puts students in the shoes of a young Head of AI at an Accra health startup whose speech-to-text product fails an audit.",
+    "links": []
+  },
+  {
+    "code": "ICS 573",
+    "name": "Information Security Management and Incident Response",
+    "summary": "The cybersecurity track's course (Clifford, Germain, Isaac and Mubarak), run as one long case: Sika Connect, a small Accra lender moving from paper to a web app, a mobile app and 40 field agents on Android phones. The team first pitches the board a security organisation and incident-response approach built on NIST CSF 2.0, NIST SP 800-61r3 and ISO/IEC 27001, with Ghana's Cyber Security Act and Bank of Ghana directives in view. It then writes the incident-response plan and a forensics toolkit for a Windows-heavy office, sized to grow to all 16 regions, and tests the plan through the PICERL cycle with simulated incidents on a home lab of a Linux server, Windows laptops and a phone, mapped to MITRE ATT&CK and the CIS Controls. Later Prosits cover machine learning for spotting malware beacons in Zeek network logs, and why false positives sink it; cyber threat intelligence; and the agents' phones, comparing a paid scanner with free Wazuh on the same lab and pricing what \"free\" really costs. Groups also run research seminars across six areas, from SOC alert fatigue and LLM agents in security operations to fraud and identity in Africa.",
+    "links": [
+      {
+        "label": "Course text: Khanna, Digital Forensics and Incident Response",
+        "url": "https://buku.app/book/176531"
+      },
+      {
+        "label": "Linux Foundation: Introduction to Linux (edX)",
+        "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux"
+      },
+      {
+        "label": "Linux man pages (man7)",
+        "url": "https://man7.org/"
+      },
+      {
+        "label": "Learning your environment layer by layer (OSI)",
+        "url": "https://webtech_learning.kgosafomaafo.workers.dev/"
+      }
+    ]
+  },
+  {
+    "code": "ICS 510",
+    "name": "Foundations of Intelligent Computing Systems Seminar",
+    "summary": "A week-long opening seminar before the term (31 August to 3 September 2026): an introduction to the programme and to problem-based learning, a first Prosit on capacity building for intelligent computing systems, time with Abraham Odoi (CTO, Npontu Technologies) and Desmond Koney (founder, Complete Farmer), and field trips to Google Research in Accra and the PAIX data centre.",
+    "links": []
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "year": "2026",
+    "title": "Does an Offline Staff Board Keep a Clinic Queue Correct When the Network Fails? Evidence from Twɛn",
+    "authors": "Liza Aikins, Micheal Boadi, Henry Kofi Brandoh, Joseph Etse, Kobina Opei Jr., Eric Sunu",
+    "venue": "Ashesi Software Engineering Research Conference (ASERC), December 2026",
+    "url": "#work",
+    "status": "Conference paper"
+  },
+  {
+    "year": "2026",
+    "title": "Supporting Vehicle Safety in Ghana through Preventive Maintenance Reminders and Assessed Mechanic Discovery",
+    "authors": "Henry Nii-Amarh Olletey, Eugene Emmanuel Sewor, Alice Iris Kare Acquah, Elise Kennedy-Angbo, Germain Emil Allotey-Pappoe, Isaac Ansah Amoah",
+    "venue": "Ashesi Software Engineering Research Conference (ASERC), December 2026",
+    "url": "#work",
+    "status": "Conference paper"
+  },
+  {
+    "year": "2026",
+    "title": "Orb GraphRAG pipeline study: raw results and model-call cache",
+    "authors": "Joseph Etse",
+    "venue": "Zenodo dataset, version 2 (November 2026). Ten rounds on HotpotQA and MuSiQue; 87,203 recorded model calls.",
+    "url": "https://zenodo.org/search?q=%22Etse%2C%20Joseph%22",
+    "status": "Dataset"
+  },
+  {
+    "year": "2026",
+    "title": "Explain, Explain, Explain: Uncertainty–Explanation Alignment for EEG Models Under Artifact and Explainer Perturbations",
+    "authors": "Micheal Boadi",
+    "venue": "AISB 2026, XTAI Symposium",
+    "url": "https://1realmicheal.github.io/",
+    "status": "Accepted"
+  },
+  {
+    "year": "2026",
+    "title": "Post-Quantum Cryptographic Migration in Digital Financial Infrastructure Using ABC Migration Model: An Evidence-Based Assessment",
+    "authors": "Mubarak Tijani and co-authors",
+    "venue": "IEEE ICSID 2026",
+    "url": "https://doi.org/10.1109/ICSID69485.2026.11779172",
+    "status": null
+  },
+  {
+    "year": "2026",
+    "title": "A Blockchain-Secured Decentralised VPN",
+    "authors": "Mubarak Tijani and co-authors",
+    "venue": "IEEE ICSID 2026",
+    "url": "https://ieeexplore.ieee.org/document/11779195",
+    "status": null
+  },
+  {
+    "year": "2026",
+    "title": "End to end prediction of optimal power flow in sustainable power system using physics-informed spatiotemporal graph neural network",
+    "authors": "A.-M. I. Malori, E. A. Frimpong, F. E. Boafo, E. Twumasi, P. Asigri, B. M. Adjei",
+    "venue": "Electrical Engineering and Energy (ELENE), June 2026",
+    "url": "https://doi.org/10.64470/elene.2026.33",
+    "status": null
+  },
+  {
+    "year": "2026",
+    "title": "Warm-starting conventional solver for ACOPF prediction using Modified Seagull Optimization Algorithm and physics-informed spatiotemporal graph neural network",
+    "authors": "A.-M. I. Malori, E. A. Frimpong, F. B. Effah, E. Twumasi, P. Asigri, B. M. Adjei",
+    "venue": "Electrical Engineering and Energy (ELENE), 2026",
+    "url": "https://doi.org/10.64470/elene.2026.34",
+    "status": null
+  },
+  {
+    "year": "2026",
+    "title": "DPASNet: Dual-Path Adaptive Segmentation Network for skin lesion analysis",
+    "authors": "Micheal Boadi",
+    "venue": "Submitting to the 4th DEMI Workshop, MICCAI 2026",
+    "url": "https://1realmicheal.github.io/",
+    "status": "In preparation"
+  },
+  {
+    "year": "2026",
+    "title": "From Local Features to Global Context: A Systematic Review of CNN–Vision Transformer Hybrids for Skin Lesion Analysis",
+    "authors": "Micheal Boadi",
+    "venue": "Submitting to MDPI Diagnostics",
+    "url": "https://1realmicheal.github.io/",
+    "status": "In preparation"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "liza",
+  "name": "Liza Ekua Ndede Aikins",
+  "github": "lnaikins",
+  "avatar": "https://github.com/lnaikins.png?size=200",
+  "focus": "Android & data",
+  "areas": [
+    "Software",
+    "Data"
+  ],
+  "track": null,
+  "one_liner": "Kotlin and Jetpack Compose developer with data work at Telecel and operations at Kofa.",
+  "profile": [
+    "Liza is an Android developer working mainly in Kotlin and Jetpack Compose, with web development, SQL and data visualisation alongside. Through BecauseSheCan's Mobile Engineering mentorship (Cohort 3, 2024) she built Note.d, a note-taking app, and Photos Splash, an app built on the Unsplash API, both in Compose.",
+    "She did her national service as a technical operations engineer at Kofa, the Ghanaian electric-motorbike and battery-swapping company (2025 to 2026). Before that she interned in data and analytics at Telecel Ghana, querying data on 7.2 million subscribers in SQL and building Tableau and Power BI dashboards, and in IT at MTN Ghana, where she configured software-defined-perimeter access with AppGate. Earlier internships took her to Access Bank and Tema General Hospital. Since 2025 she has volunteered with TechAble, a non-profit that trains persons living with disabilities in digital skills.",
+    "She studied Computer Science at KNUST (2022 to 2025), after Wesley Girls' High School, where she was vice president of the Ghana United Nations Students Association and a Robotics Club member. In class she owns database schemas, migrations and sync for offline-first apps, and testing, retrieval and evaluation for LLM-driven systems."
+  ],
+  "now": [
+    "MSc ICS student"
+  ],
+  "before": [
+    "Technical Operations Engineer, Kofa (2025 to 2026)",
+    "Data and Analytics Intern, Telecel Ghana (2024)",
+    "IT Intern, MTN Ghana (2023)"
+  ],
+  "education": [
+    "BSc Computer Science, KNUST (2025)"
+  ],
+  "recognition": [
+    "BecauseSheCan Mobile Engineering, Cohort 3 (2024)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/lnaikins"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/liza-aikins/"
+    }
+  ],
+  "note": null
+}

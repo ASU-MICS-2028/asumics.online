@@ -1,0 +1,34 @@
+{
+  "id": "germain",
+  "name": "Germain Emil Allotey-Pappoe",
+  "github": "germainemil1",
+  "avatar": "https://github.com/germainemil1.png?size=200",
+  "focus": "Cybersecurity & presales",
+  "areas": [
+    "Security"
+  ],
+  "track": "Cybersecurity",
+  "one_liner": "Presales engineer at EITBS helping organisations adopt enterprise security and data-protection tools.",
+  "profile": [
+    "Germain is an IT and cybersecurity professional. Since 2024 he has been a presales engineer at EITBS Limited in Accra, helping organisations choose and adopt enterprise security and data-protection solutions. Before that he was a help-desk specialist at GETFund, the Ghana Education Trust Fund.",
+    "He holds a BSc in Information Technology from GCTU (2022). In the programme he is on the cybersecurity track, taking Information Security Management and Incident Response, and works on the Upstream cloud team and on the machine-learning capstone building weekly flood early warnings for Ghana's 16 regions, and sits in the Nkenten company for Software Engineering and Group 2 for Cybersecurity."
+  ],
+  "now": [
+    "Presales Engineer, EITBS Limited (since 2024)",
+    "MSc ICS student"
+  ],
+  "before": [
+    "Help-desk Specialist, GETFund"
+  ],
+  "education": [
+    "BSc Information Technology, GCTU (2022)"
+  ],
+  "recognition": [],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/germainemil1"
+    }
+  ],
+  "note": "Short profile for now: Germain's LinkedIn is temporarily unavailable, so this draws on the class README. A fuller entry is coming."
+}

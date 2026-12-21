@@ -1,0 +1,59 @@
+{
+  "id": "eugene",
+  "name": "Eugene Emmanuel Sewor",
+  "github": "eugene-sew",
+  "avatar": "https://github.com/eugene-sew.png?size=200",
+  "focus": "DevOps & cloud",
+  "areas": [
+    "Cloud",
+    "Security",
+    "Software"
+  ],
+  "track": null,
+  "one_liner": "AWS architect and ISO 27001 lead auditor who built an offline-first mentorship platform for 3,300+ learners.",
+  "profile": [
+    "Eugene is a DevOps engineer and full-stack developer who puts it this way: most people either build systems or build people, and he doesn't see why it has to be one or the other. He is an AWS Certified Solutions Architect (Associate) and an ISO/IEC 27001:2022 Lead Auditor, and in the MSc is exploring where cloud infrastructure meets applied AI.",
+    "Until September 2026 he was Digital Innovation Lead at LIFE-MAC Africa in Ho. There he built Mentorlings, an offline-first, AI-powered mentorship platform that matches Basic 7 to 9 students with mentors and now serves more than 3,300 learners across 32 partner schools. He led a small team building Pulse, a modular system for digital records, RFID attendance, identity and access, and HR; built RePro, a receipt-processing pipeline for finance, and Nunya, an internal knowledge system; and owned infrastructure and security (IAM, VPC, firewalls, uptime monitoring). He also wrote the first structured audit of LIFE-MAC's STEMize programme, which has reached 1,800+ students in 36+ schools.",
+    "Before that he trained as a DevOps engineer at AmaliTech, provisioning AWS with Terraform, running blue-green and rolling zero-downtime deployments without Kubernetes, building monitoring and alerting tooling, and fixing slow RDS queries. His public projects include a multi-region ECS Fargate setup with pilot-light disaster recovery, Prometheus and Grafana observability, Ansible automation and serverless apps on AWS CDK. Earlier he was a React front-end engineer at Atmos in Ho. BTech IT, Ho Technical University (2025).",
+    "He also builds products of his own. He is founder and engineer of TableTap, a live multi-tenant restaurant operating system for African food businesses (Django, PostgreSQL, React), and co-founded OneHive Africa, a live platform connecting investors with rural beekeepers, where he led engineering end to end. BallotBase is his election-management platform with real-time results. His final-year work includes ScamView, a machine-learning system that detects scam messages in Ghanaian mobile communications, and he won Hacklab 2021 with an acoustic model that listens for chainsaws to detect illegal logging in Ghana's forests. At GSTEP 2026 his team built RiverWatch PRO, an IoT system for real-time flood and drowning risk. He writes long-form articles on his site about his builds, from fine-tuning a small model for health on a free GPU to the class's NkwaPay and AgroConnect projects, and mentors early-career developers one to one."
+  ],
+  "now": [
+    "Co-founder, OneHive Africa",
+    "MSc ICS student"
+  ],
+  "before": [
+    "Digital Innovation Lead, LIFE-MAC Africa (2024 to 2026)",
+    "DevOps Trainee, AmaliTech (2025)",
+    "Frontend Engineer, Atmos (2023 to 2024)"
+  ],
+  "education": [
+    "BTech Information Technology, Ho Technical University (2025)"
+  ],
+  "recognition": [
+    "AWS Certified Solutions Architect, Associate (2025)",
+    "ISO/IEC 27001:2022 Lead Auditor (2025)"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://eugened3v.cloud/"
+    },
+    {
+      "label": "Articles",
+      "url": "https://eugened3v.cloud/articles"
+    },
+    {
+      "label": "BallotBase",
+      "url": "https://www.ballotbase.site/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/eugene-sew"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/eugene-sewor/"
+    }
+  ],
+  "note": null
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "course": "Software Engineering",
+    "teams": [
+      {
+        "name": "Nyansapo",
+        "members": [
+          "Eric",
+          "Henry B.",
+          "Joseph",
+          "Kobina",
+          "Liza",
+          "Micheal"
+        ]
+      },
+      {
+        "name": "Nkenten",
+        "members": [
+          "Alice",
+          "Elise",
+          "Eugene",
+          "Germain",
+          "Henry O.",
+          "Isaac"
+        ]
+      }
+    ]
+  },
+  {
+    "course": "Cloud Computing",
+    "teams": [
+      {
+        "name": "Upstream",
+        "members": [
+          "Bernard",
+          "Germain",
+          "Liza",
+          "Mubarak"
+        ]
+      },
+      {
+        "name": "Storm Surfers",
+        "members": [
+          "Alice",
+          "Clifford",
+          "Eric",
+          "Henry B.",
+          "Isaac"
+        ]
+      },
+      {
+        "name": "Highlanders",
+        "members": [
+          "Elise",
+          "Eugene",
+          "Joseph",
+          "Perfect"
+        ]
+      }
+    ]
+  },
+  {
+    "course": "Machine Learning",
+    "teams": [
+      {
+        "name": "Group 1",
+        "members": [
+          "Alice",
+          "Germain",
+          "Joseph",
+          "Liza"
+        ]
+      },
+      {
+        "name": "Group 2",
+        "members": [
+          "Bernard",
+          "Eugene",
+          "Henry B.",
+          "Perfect"
+        ]
+      },
+      {
+        "name": "Group 3",
+        "members": [
+          "Clifford",
+          "Eric",
+          "Kobina",
+          "Mubarak"
+        ]
+      },
+      {
+        "name": "Group 4",
+        "members": [
+          "Elise",
+          "Henry O.",
+          "Isaac",
+          "Micheal"
+        ]
+      }
+    ]
+  },
+  {
+    "course": "Natural Language Processing",
+    "teams": [
+      {
+        "name": "Group 1",
+        "members": [
+          "Alice",
+          "Bernard",
+          "Eric",
+          "Joseph",
+          "Micheal"
+        ]
+      },
+      {
+        "name": "Group 2",
+        "members": [
+          "Elise",
+          "Isaac",
+          "Kobina",
+          "Perfect"
+        ]
+      },
+      {
+        "name": "Group 3",
+        "members": [
+          "Eugene",
+          "Henry B.",
+          "Henry O.",
+          "Liza"
+        ]
+      }
+    ]
+  },
+  {
+    "course": "Cybersecurity",
+    "teams": [
+      {
+        "name": "Group 1",
+        "members": [
+          "Elise",
+          "Eugene",
+          "Joseph",
+          "Liza"
+        ]
+      },
+      {
+        "name": "Group 2",
+        "members": [
+          "Alice",
+          "Germain",
+          "Isaac",
+          "Mubarak"
+        ]
+      },
+      {
+        "name": "Group 3",
+        "members": [
+          "Clifford",
+          "Eric",
+          "Henry O.",
+          "Kobina"
+        ]
+      },
+      {
+        "name": "Group 4",
+        "members": [
+          "Bernard",
+          "Micheal",
+          "Perfect"
+        ]
+      }
+    ]
+  }
+]

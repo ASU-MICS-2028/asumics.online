@@ -1,0 +1,68 @@
+{
+  "id": "joseph",
+  "name": "Joseph Delali Kodzo Etse",
+  "github": "josetseph",
+  "avatar": "https://github.com/josetseph.png?size=200",
+  "focus": "Backend, fintech & knowledge graphs",
+  "areas": [
+    "Software",
+    "AI/ML",
+    "Research"
+  ],
+  "track": null,
+  "one_liner": "Co-founder and CTO of Votex 365; builds Orb, a local-first knowledge graph you can chat with. Class rep.",
+  "profile": [
+    "Joseph came to software through storytelling: he wrote poems and short stories in secondary school, taught himself video production and 3D animation to tell them, and found programming through game development, a path Ashesi featured in its September 2026 profile of him. He is now a backend engineer and co-founder who has spent more than five years building and scaling backend systems, and the cohort's class representative.",
+    "Votex 365 began in his third year at KNUST, when he and two colleagues set out to fix unreliable, opaque e-voting on campus; it has since grown into a registered company. Since 2023 he has been co-founder and CTO of Votex 365 in Accra, leading its e-voting and e-ticketing platform (50+ clients, over GHS 2 million processed), a WhatsApp voting and ticketing bot alongside the USSD flow, FundWeave, a crowdfunding platform for founders, and VMS, a multi-tenant business-email service with per-business subscription pricing. Since December 2025 he has also been a backend engineer at Livecops, building price-tracking scrapers across major UK and US retailers with real-time deal alerts.",
+    "Earlier he built the core FastAPI booking API and the full backend for Ceruba's hotel-booking platform (Supabase, AWS, Paystack, SMS and email), and founded SeveighTech, which delivered the GavelGH auction platform, the Pharmaceutical Students' Federation of Ghana website, a KNUST alumni yearbook, an experimental lottery on Arbitrum and a tech podcast.",
+    "His current research project is Orb, an open-source desktop app that turns notes, audio, images and PDFs into a knowledge graph you can question with small local models. It grew out of his own frustration with finding things across his files, and out of a research interest in running AI locally so sensitive data never has to leave the machine. He benchmarked its retrieval pipeline over months on HotpotQA and MuSiQue, comparing extraction models, retrieval strategies and rerankers, and published the full raw results and 87,000 recorded model calls as an open dataset. He holds a BSc in Computer Science from KNUST (2023), where the Computer Science Society named him best student entrepreneur, and completed the ALX Founder Academy."
+  ],
+  "now": [
+    "Co-founder and CTO, Votex 365",
+    "Backend Engineer, Livecops",
+    "MSc ICS student and class rep"
+  ],
+  "before": [
+    "Backend Developer, Ceruba (2023 to 2024)",
+    "Founder, SeveighTech (2022 to 2025)",
+    "Backend intern, Jejelly (2022)"
+  ],
+  "education": [
+    "BSc Computer Science, KNUST (2023)"
+  ],
+  "recognition": [
+    "Best Student Entrepreneur, KNUST Computer Science Society (2023)",
+    "ALX Founder Academy (2024)"
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://www.josetseph.com/"
+    },
+    {
+      "label": "Ashesi feature",
+      "url": "https://ashesi.edu.gh/joseph-delali-etsey-m28-finds-possibilities-in-problems/"
+    },
+    {
+      "label": "Orb",
+      "url": "https://github.com/josetseph/Orb"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/josetseph"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/josetseph"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/josetseph/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/josetseph"
+    }
+  ],
+  "note": null
+}

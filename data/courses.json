@@ -3,7 +3,12 @@
     "code": "ICS 530",
     "name": "Software Engineering Essentials",
     "summary": "The term started with inclusive design for Ashesi's own Akornor Cafeteria: one team designed a digital ordering system for visually impaired users and the other for students with ADHD, first as researched Figma prototypes, then as use-case, flow and sequence models of what happens inside the system. Quizzes and interviews covered design patterns, software quality estimation, and availability and reliability calculations. The capstone, worth 40% of the grade, splits the class into two companies that build an intelligent system for an African problem with Scrum from 9 November to 18 December, then present a working prototype and an ACM-format paper at the Ashesi Software Engineering Research Conference (ASERC). Nyansapo built Twɛn, a virtual queue for outpatient clinics that patients join by USSD, SMS or web. Its paper tests whether the offline staff board keeps the queue correct when the network fails: across 140 simulated outages and 15,505 staff taps, no action was lost or applied twice. Nkenten built AutoCare, a mobile and web system that reminds drivers when safety-related servicing is due and helps them find a mechanic whose skills have been assessed service by service, with a USSD menu for drivers without mobile data. Its paper reports a 72-hour availability test in which all three monitored checks beat a 99% target, and a survey of 19 drivers and interviews with three mechanics: twelve drivers had missed or delayed a service in the past year because they forgot it was due.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/software-engineering-essentials/"
+      }
+    ]
   },
   {
     "code": "ICS 534",

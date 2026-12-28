@@ -31,7 +31,12 @@
     "code": "ICS 554",
     "name": "Natural Language Processing",
     "summary": "Language models from scratch for Ewe (n-gram versus LSTM and transformer), adapting an open LLM to health and agriculture with LoRA, and a platform where agents turn a plain-language description into a running, tested API. Prosit 3 is speech recognition: a dictation system so doctors at a pan-African hospital network can speak their notes, trained on AfriSpeech-200 African-accented English, with the case for transformers over RNNs. Final projects include \"What did my MP say?\", which answers plain-language questions about Ghana's Hansard from 402,308 speeches and checks every line of the answer against the record.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/natural-language-processing/"
+      }
+    ]
   },
   {
     "code": "ICS 570",

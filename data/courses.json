@@ -9,7 +9,12 @@
     "code": "ICS 534",
     "name": "Cloud Computing",
     "summary": "Three Prosits, built up through fourteen weekly labs. AgroConnect Ghana starts from empty cloud accounts compared across AWS, Azure and Google Cloud, and grows into containerised microservices, a managed database, an offline-capable web app for farmers and a multi-country network with a load balancer. One team (Highlanders) deployed to AWS Cape Town after measuring 74 ms from Ghana against 117 ms for London, used client-generated IDs so offline retries never duplicate a farmer, cut network costs from $32 to $3 a month, and served English, Twi and Ewe with audio and a USSD menu for feature phones. HealthConnect Ghana, set with the Ghana Health Service as client, connects rural communities to care: scoped access control, encryption and a FHIR-aligned health record, serverless appointment reminders, a basic telemedicine video call, and a CI/CD pipeline with infrastructure as code. SmartCity Accra, for the Accra Metropolitan Assembly, adds auto-scaling, monitoring and load testing, a cost and sustainability model, a live IoT sensor pipeline, and an urban-analytics ML model trained, deployed and monitored in the cloud, before a final lab ties all three together. Each student also reviewed a recent cloud-systems research paper.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/cloud-computing/"
+      }
+    ]
   },
   {
     "code": "ICS 553",

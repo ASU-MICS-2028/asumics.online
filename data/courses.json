@@ -47,7 +47,12 @@
     "code": "ICS 570",
     "name": "Cybersecurity Essentials",
     "summary": "A secure student-records portal with passkey sign-in, per-request role and ownership checks and AES-256-GCM, with an evidence report of attacks and defences.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/cyber-security-essentials/"
+      }
+    ]
   },
   {
     "code": "ICS 521",

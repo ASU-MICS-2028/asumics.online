@@ -58,7 +58,12 @@
     "code": "ICS 521",
     "name": "Leadership and Ethics Seminar",
     "summary": "A seminar for the whole class on what good leadership is, with a focus on leading where algorithms, automation and data raise new questions of transparency, harm and responsibility. Topics ran from self-awareness and emotional intelligence to influence, followership, diversity, corporate governance and moral courage. The mid-semester Prosit applied Goleman's leadership styles to a struggling Ghanaian govtech firm, and groups presented servant, transformational, transactional, adaptive and value-based leadership through an African Ubuntu lens. A guest lecture covered AI as a teammate and the EU AI Act. The final case, \"Nuru Is Not Neutral\", puts students in the shoes of a young Head of AI at an Accra health startup whose speech-to-text product fails an audit.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/leadership-and-ethics/"
+      }
+    ]
   },
   {
     "code": "ICS 573",

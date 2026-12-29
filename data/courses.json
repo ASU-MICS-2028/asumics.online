@@ -92,6 +92,11 @@
     "code": "ICS 510",
     "name": "Foundations of Intelligent Computing Systems Seminar",
     "summary": "A week-long opening seminar before the term (31 August to 3 September 2026): an introduction to the programme and to problem-based learning, a first Prosit on capacity building for intelligent computing systems, time with the chief technology officer of Npontu Technologies and the founder of Complete Farmer, and field trips to Google Research in Accra and the PAIX data centre.",
-    "links": []
+    "links": [
+      {
+        "label": "Free lessons",
+        "url": "https://learn.asumics.online/foundations-of-intelligent-computing/"
+      }
+    ]
   }
 ]

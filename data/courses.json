@@ -68,12 +68,8 @@
   {
     "code": "ICS 573",
     "name": "Information Security Management and Incident Response",
-    "summary": "The cybersecurity track's course (Clifford, Germain, Isaac and Mubarak), run as one long case: Sika Connect, a small Accra lender moving from paper to a web app, a mobile app and 40 field agents on Android phones. The team first pitches the board a security organisation and incident-response approach built on NIST CSF 2.0, NIST SP 800-61r3 and ISO/IEC 27001, with Ghana's Cyber Security Act and Bank of Ghana directives in view. It then writes the incident-response plan and a forensics toolkit for a Windows-heavy office, sized to grow to all 16 regions, and tests the plan through the PICERL cycle with simulated incidents on a home lab of a Linux server, Windows laptops and a phone, mapped to MITRE ATT&CK and the CIS Controls. Later Prosits cover machine learning for spotting malware beacons in Zeek network logs, and why false positives sink it; cyber threat intelligence; and the agents' phones, comparing a paid scanner with free Wazuh on the same lab and pricing what \"free\" really costs. Groups also run research seminars across six areas, from SOC alert fatigue and LLM agents in security operations to fraud and identity in Africa.",
+    "summary": "The cybersecurity track's course, run as one long case: Sika Connect, a small Accra lender moving from paper to a web app, a mobile app and 40 field agents on Android phones. The team first pitches the board a security organisation and incident-response approach built on NIST CSF 2.0, NIST SP 800-61r3 and ISO/IEC 27001, with Ghana's Cyber Security Act and Bank of Ghana directives in view. It then writes the incident-response plan and a forensics toolkit for a Windows-heavy office, sized to grow to all 16 regions, and tests the plan through the PICERL cycle with simulated incidents on a home lab of a Linux server, Windows laptops and a phone, mapped to MITRE ATT&CK and the CIS Controls. Later Prosits cover machine learning for spotting malware beacons in Zeek network logs, and why false positives sink it; cyber threat intelligence; and the agents' phones, comparing a paid scanner with free Wazuh on the same lab and pricing what \"free\" really costs. Groups also run research seminars across six areas, from SOC alert fatigue and LLM agents in security operations to fraud and identity in Africa.",
     "links": [
-      {
-        "label": "Course text: Khanna, Digital Forensics and Incident Response",
-        "url": "https://buku.app/book/176531"
-      },
       {
         "label": "Linux Foundation: Introduction to Linux (edX)",
         "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux"
@@ -81,10 +77,6 @@
       {
         "label": "Linux man pages (man7)",
         "url": "https://man7.org/"
-      },
-      {
-        "label": "Learning your environment layer by layer (OSI)",
-        "url": "https://webtech_learning.kgosafomaafo.workers.dev/"
       }
     ]
   },
